@@ -18,11 +18,11 @@ extern "C" {
  * Year is 0..99, representing 2000..2099. Hours use 24-hour format.
  */
 #define EXT_RTC_PRESET_YEAR               26U
-#define EXT_RTC_PRESET_MONTH              7U
-#define EXT_RTC_PRESET_DATE               31U
+#define EXT_RTC_PRESET_MONTH              10U
+#define EXT_RTC_PRESET_DATE               15U
 #define EXT_RTC_PRESET_WEEKDAY            RTC_WEEKDAY_FRIDAY
-#define EXT_RTC_PRESET_HOUR               9U
-#define EXT_RTC_PRESET_MINUTE             30U
+#define EXT_RTC_PRESET_HOUR               13U
+#define EXT_RTC_PRESET_MINUTE             16U
 #define EXT_RTC_PRESET_SECOND             0U
 
 HAL_StatusTypeDef AppExtRtcSd2506_ReadDateTime(I2C_HandleTypeDef *hi2c,

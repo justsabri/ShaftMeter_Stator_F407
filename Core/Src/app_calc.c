@@ -446,7 +446,7 @@ void AppCalc_Compute1s(const app_calc_ctx_t *ctx, result_1s_t *out)
   micro_strain_ch1 = strain_ch1 * MICRO_STRAIN_SCALE;
   micro_strain_ch2 = strain_ch2 * MICRO_STRAIN_SCALE;
   torque_knm_calc = (strain_ch1 * s_torque_coeff) / 1000.0f;
-  thrust_kn_calc = TO_OPPOSITE * (strain_ch2 * s_thrust_coeff) / 1000.0f / 1.273;
+  thrust_kn_calc = TO_OPPOSITE * (strain_ch2 * s_thrust_coeff) / 1000.0f / (1 + s_last_poisson_ratio);
   power_kw_calc = torque_knm_calc * avg_rpm * OMEGA_PER_RPM;
 
   out->timestamp_ms = HAL_GetTick();
